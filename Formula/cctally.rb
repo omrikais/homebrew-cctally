@@ -1,8 +1,8 @@
 class Cctally < Formula
   desc "Track Claude Code subscription usage as $-per-1% weekly trend"
   homepage "https://github.com/omrikais/cctally"
-  url "https://github.com/omrikais/cctally/archive/refs/tags/v1.129.1.tar.gz"
-  sha256 "b400cc56723663602919a51694be2c85869612629652576d1edfd098e3a50d27"
+  url "https://github.com/omrikais/cctally/archive/refs/tags/v1.130.0.tar.gz"
+  sha256 "d8b2df7b128a9dc7a71ad3224f75fec3722626f3a7b1a5f43179834e7d752e8a"
   license "Apache-2.0"
 
   depends_on "python@3.13"
